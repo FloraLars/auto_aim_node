@@ -1,0 +1,14 @@
+/auto_aim_node:
+  ros__parameters:
+    kalman:
+      Q1: 0.3
+      Q2: 0.3
+      Q3: 8.0
+      Q4: 12.0
+      R1: 1.2
+      R2: 1.2
+      P1: 10.0
+      P2: 10.0
+      P3: 10.0
+      P4: 50.0
+    serial_port: "/dev/ttyUSB0"
